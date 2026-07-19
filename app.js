@@ -161,17 +161,37 @@ hiding private data and accessing it only specific methods is called encapsulati
 // ans.withDraw(50)
 // console.log(ans.getBalance())
 /*==================================== Question No 8 =========================================
-
+throttling
 ======================================= Answer =====================================*/
+// let input = document.getElementById('input')
+// let timeoutId = null;
 
+// input.addEventListener('input', () => {
+//     if (timeoutId) return; // agar already timer chal raha hai to kuch mat karo
+    
+//     timeoutId = setTimeout(() => {
+//         console.log('Value:', input.value); // 1000ms baad ek hi baar chalega
+//         timeoutId = null; // reset, taaki agla cycle shuru ho sake
+//     }, 1000);
+// })
 /*==================================== Question No 9 =========================================
-
+dom trasversing 
 ======================================= Answer =====================================*/
-
+// let ul = document.getElementById('ul');
+// let target = document.getElementById('target')
+// //accessing childs 
+// console.log(ul.children);
+// console.log(ul.firstChild);
+// console.log(ul.lastChild)
+// //accessing parent 
+// console.log(target.parentElement)
+// // sibling accessing 
+// console.log(target.previousElementSibling)
+// console.log(target.nextElementSibling)
 /*==================================== Question No 10 =========================================
 
 ======================================= Answer =====================================*/
-
+             // "Hello!" (prototype se mila!)
 /*==================================== Question No 11 =========================================
 
 ======================================= Answer =====================================*/
